@@ -1,0 +1,1 @@
+## List of configration items of SignPictureManager

@@ -6,3 +6,5 @@
 |signpic.place.animation|true|Place an animated SignPicture|
 |signpic.place.rotation|true|Place a roteted SignPicture|
 |signpic.place.gif|true|Place SignPicture of Gif images|
+|signpic.command.open|OP|Open the management GUI (not implemented yet)|
+|signpic.command.scan|false|Execution of scan commands|

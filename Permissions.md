@@ -1,1 +1,8 @@
 ## Permissions
+
+|Node|Default|Description|
+|:-|:-|:-|
+|signpic.place.offset|true|Place an offset SignPicture|
+|signpic.place.animation|true|Place an animated SignPicture|
+|signpic.place.rotation|true|Place a roteted SignPicture|
+|signpic.place.gif|true|Place SignPicture of Gif images|

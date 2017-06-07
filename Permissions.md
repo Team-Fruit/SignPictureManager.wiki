@@ -7,7 +7,7 @@
 |signpic.place.animation|true|Place an animated SignPicture|
 |signpic.place.rotation|true|Place a rotated SignPicture|
 |signpic.place.gif|true|Place SignPicture of Gif images|
-|signpic.command.open|OP|Open the management GUI (not implemented yet)|
+|signpic.command.open|op|Open the management GUI (not implemented yet)|
 |signpic.command.scan|false|Execution of scan commands|
 
 To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic.place`.

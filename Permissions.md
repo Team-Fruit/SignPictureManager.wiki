@@ -9,4 +9,4 @@
 |signpic.command.open|OP|Open the management GUI (not implemented yet)|
 |signpic.command.scan|false|Execution of scan commands|
 
-To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic.place.*`.
+To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic.place`.

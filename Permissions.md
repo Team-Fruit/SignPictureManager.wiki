@@ -11,4 +11,4 @@
 |signpic.command.scan|false|Execution of scan commands|
 |signpic.command.reload|false|Reload SignPictureManager|
 
-To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic.place`.
+To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic.place.*`.

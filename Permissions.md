@@ -2,6 +2,7 @@
 
 |Node|Default|Description|
 |:-|:-|:-|
+|signpic.place|true|Place SignPicture|
 |signpic.place.offset|true|Place an offset SignPicture|
 |signpic.place.animation|true|Place an animated SignPicture|
 |signpic.place.rotation|true|Place a rotated SignPicture|

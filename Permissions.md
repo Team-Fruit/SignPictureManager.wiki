@@ -12,9 +12,9 @@ To prohibit the placement of all SignPicture with PermissionsEx, use `- -signpic
 ### Command
 |Command|Node|Default|Description|
 |:-|:-|:-|:-|
-|/sm open|signpic.command.open|op|Open the management GUI (not implemented yet)|
-|/sm scan \<arg>|signpic.command.scan|false|Execution of scan commands|
-|/sm reload|signpic.command.reload|false|Reload SignPictureManager|
+|/sm open|signpic.manage.open|op|Open the management GUI (not implemented yet)|
+|/sm scan \<arg>|signpic.manage.scan|false|Execution of scan commands|
+|/sm reload|signpic.manage.reload|false|Reload SignPictureManager|
 
 ### Manage
 |Node|Default|Description|

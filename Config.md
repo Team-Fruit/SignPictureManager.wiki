@@ -1,6 +1,6 @@
 |Element|Type|Description|
 |:-|:-|:-|
-|config-version|int|**Do not change this**|
+|~~config-version~~|int|**Do not change this**|
 |limits.offset|int|Offset limit|
 |limits.size|int|Size limit|
 |dimBlacklist|String[] (Array of String)|Prohibit placement of SignPicture in dimension|

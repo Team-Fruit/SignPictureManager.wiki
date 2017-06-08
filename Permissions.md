@@ -1,5 +1,3 @@
-## Permissions
-
 ### Place
 |Node|Default|Description|
 |:-|:-|:-|
